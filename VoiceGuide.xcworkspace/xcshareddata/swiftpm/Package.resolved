@@ -1,0 +1,15 @@
+{
+  "originHash" : "eae05cbfc38e4563259de730369ad2b7930f39c27c0025230aa98426c77d32a2",
+  "pins" : [
+    {
+      "identity" : "swiftrui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Sweekwang/SwiftRUI.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "bf1deced404f704c99a3a6e93f97dc792b5fa2ed"
+      }
+    }
+  ],
+  "version" : 3
+}
